@@ -1,0 +1,45 @@
+# Maven
+target/
+*.iml
+*.class
+*.log
+*.jar
+*.war
+*.ear
+dependency-reduced-pom.xml
+
+# Scala
+.cache/
+.scala_dependencies/
+.scala_build/
+.worksheet/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Docker
+**/logs/
+**/.docker/
+**/.env
+
+# Python (click generator)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+.idea
+.*env
